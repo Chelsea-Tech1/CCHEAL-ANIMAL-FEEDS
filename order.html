@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Place Your Order | CCHEAL Animal Feeds</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f7f1;
+        color: #26352a;
+      }
+
+      header {
+        background: #173f2a;
+        color: white;
+        text-align: center;
+        padding: 25px 15px;
+      }
+
+      header h1 {
+        color: #e6c66b;
+        margin-bottom: 8px;
+      }
+
+      nav {
+        background: #24583b;
+        padding: 15px;
+        text-align: center;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        color: #e6c66b;
+      }
+
+      .container {
+        width: 92%;
+        max-width: 1100px;
+        margin: 30px auto;
+      }
+
+      .section {
+        background: white;
+        padding: 25px;
+        margin-bottom: 30px;
+        border-radius: 12px;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+      }
+
+      h2 {
+        color: #24583b;
+        text-align: center;
+      }
+
+      .intro {
+        text-align: center;
+        line-height: 1.7;
+      }
+
+      .table-wrapper {
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        min-width: 550px;
+      }
+
+      th {
+        background: #24583b;
+        color: white;
+        padding: 15px 10px;
+      }
+
+      td {
+        padding: 14px 10px;
+        border: 1px solid #ddd;
+        text-align: center;
+      }
+
+      tr:nth-child(even) {
+        background: #edf3ec;
+      }
+
+      .note {
+        color: #666;
+        font-size: 13px;
+        margin-top: 12px;
+      }
+
+      form {
+        max-width: 750px;
+        margin: auto;
+      }
+
+      label {
+        display: block;
+        margin-top: 17px;
+        font-weight: bold;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 12px;
+        margin-top: 7px;
+        border: 1px solid #bbb;
+        border-radius: 6px;
+        font-size: 15px;
+      }
+
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: 2px solid #b69b4a;
+        border-color: #24583b;
+      }
+
+      .choice {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        margin-top: 12px;
+      }
+
+      .choice input {
+        width: auto;
+        margin: 0;
+      }
+
+      .choice label {
+        margin: 0;
+        font-weight: normal;
+      }
+
+      .total-box {
+        background: #edf3ec;
+        padding: 18px;
+        margin-top: 22px;
+        border-left: 5px solid #24583b;
+        border-radius: 6px;
+      }
+
+      .total-box h3 {
+        margin: 5px 0;
+        color: #24583b;
+      }
+
+      button {
+        background: #24583b;
+        color: white;
+        border: none;
+        padding: 15px;
+        width: 100%;
+        margin-top: 25px;
+        font-size: 17px;
+        font-weight: bold;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #173f2a;
+      }
+
+      footer {
+        background: #173f2a;
+        color: white;
+        text-align: center;
+        padding: 25px 15px;
+        margin-top: 40px;
+      }
+
+      @media (max-width: 600px) {
+        nav a {
+          display: inline-block;
+          margin: 7px;
+        }
+
+        .section {
+          padding: 17px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>CCHEAL ANIMAL FEEDS</h1>
+      <p>Quality Animal Feeds for Healthy and Productive Animals</p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="order.html">Place an Order</a>
+    </nav>
+
+    <div class="container">
+      <section class="section">
+        <h2>Our Animal Feeds Price List</h2>
+
+        <p class="intro">
+          Choose from our range of quality animal feeds. Check our prices below
+          before placing your order.
+        </p>
+
+        <div class="table-wrapper">
+          <table>
+            <tr>
+              <th>Feed Type</th>
+              <th>50 kg</th>
+              <th>25 kg</th>
+              <th>10 kg</th>
+              <th>5 kg</th>
+            </tr>
+
+            <tr>
+              <td>Dairy Feeds</td>
+              <td>KSh 2,900</td>
+              <td>KSh 1,500</td>
+              <td>KSh 600</td>
+              <td>KSh 320</td>
+            </tr>
+
+            <tr>
+              <td>Cattle Feeds</td>
+              <td>KSh 3,200</td>
+              <td>KSh 1,650</td>
+              <td>KSh 680</td>
+              <td>KSh 350</td>
+            </tr>
+
+            <tr>
+              <td>Pig Feeds</td>
+              <td>KSh 2,400</td>
+              <td>KSh 1,250</td>
+              <td>KSh 520</td>
+              <td>KSh 280</td>
+            </tr>
+
+            <tr>
+              <td>Poultry Feeds</td>
+              <td>KSh 4,000</td>
+              <td>KSh 2,100</td>
+              <td>KSh 850</td>
+              <td>KSh 450</td>
+            </tr>
+
+            <tr>
+              <td>Dog Feeds</td>
+              <td>KSh 9,500</td>
+              <td>KSh 4,900</td>
+              <td>KSh 2,000</td>
+              <td>KSh 1,050</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Place Your Order</h2>
+
+        <p class="intro">
+          Fill in the form below. Your order details will be prepared and sent
+          to our WhatsApp.
+        </p>
+
+        <form id="orderForm">
+          <label for="customerName">Full Name</label>
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your full name"
+            required
+          />
+
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Enter your phone number"
+            required
+          />
+
+          <label for="feed">Select Animal Feed</label>
+          <select id="feed" required>
+            <option value="">Choose feed type</option>
+            <option value="Dairy Feeds">Dairy Feeds</option>
+            <option value="Cattle Feeds">Cattle Feeds</option>
+            <option value="Pig Feeds">Pig Feeds</option>
+            <option value="Poultry Feeds">Poultry Feeds</option>
+            <option value="Dog Feeds">Dog Feeds</option>
+          </select>
+
+          <label for="size">Select Package Size</label>
+          <select id="size" required>
+            <option value="">Choose package size</option>
+            <option value="50">50 kg</option>
+            <option value="25">25 kg</option>
+            <option value="10">10 kg</option>
+            <option value="5">5 kg</option>
+          </select>
+
+          <label for="quantity">Number of Bags</label>
+          <input
+            type="number"
+            id="quantity"
+            min="1"
+            step="1"
+            value="1"
+            required
+          />
+
+          <div class="total-box">
+            <p>Price per bag:</p>
+            <h3 id="unitPrice">KSh 0</h3>
+
+            <p>Total Order Amount:</p>
+            <h3 id="totalPrice">KSh 0</h3>
+          </div>
+
+          <label>How would you like to receive your order?</label>
+
+          <div class="choice">
+            <input
+              type="radio"
+              id="delivery"
+              name="method"
+              value="Delivery"
+              required
+            />
+            <label for="delivery">I want delivery to my location</label>
+          </div>
+
+          <div class="choice">
+            <input
+              type="radio"
+              id="pickup"
+              name="method"
+              value="Shop Collection"
+            />
+            <label for="pickup">I will collect from the shop</label>
+          </div>
+
+          <div id="deliveryDetails" style="display: none">
+            <label for="location">Delivery Location</label>
+            <input
+              type="text"
+              id="location"
+              placeholder="Enter your town, village or estate"
+            />
+          </div>
+
+          <label for="instructions">Additional Instructions (Optional)</label>
+          <textarea
+            id="instructions"
+            rows="4"
+            placeholder="Any additional information about your order?"
+          ></textarea>
+
+          <button type="submit">SUBMIT ORDER VIA WHATSAPP</button>
+        </form>
+      </section>
+    </div>
+
+    <footer>
+      <h3>CCHEAL ANIMAL FEEDS</h3>
+      <p>Quality Feeds. Healthy Animals. Better Farming.</p>
+      <p>Phone: 0135146499</p>
+      <p>Email: ayotinyanduko@gmail.com</p>
+      <p>Location: Kirinyaga, Kenya</p>
+    </footer>
+
+    <script>
+      const prices = {
+        "Dairy Feeds": {
+          50: 2900,
+          25: 1500,
+          10: 600,
+          5: 320,
+        },
+
+        "Cattle Feeds": {
+          50: 3200,
+          25: 1650,
+          10: 680,
+          5: 350,
+        },
+
+        "Pig Feeds": {
+          50: 2400,
+          25: 1250,
+          10: 520,
+          5: 280,
+        },
+
+        "Poultry Feeds": {
+          50: 4000,
+          25: 2100,
+          10: 850,
+          5: 450,
+        },
+
+        "Dog Feeds": {
+          50: 9500,
+          25: 4900,
+          10: 2000,
+          5: 1050,
+        },
+      };
+
+      const feed = document.getElementById("feed");
+      const size = document.getElementById("size");
+      const quantity = document.getElementById("quantity");
+
+      const unitPrice = document.getElementById("unitPrice");
+      const totalPrice = document.getElementById("totalPrice");
+
+      const delivery = document.getElementById("delivery");
+      const pickup = document.getElementById("pickup");
+      const deliveryDetails = document.getElementById("deliveryDetails");
+      const location = document.getElementById("location");
+
+      // Calculate the total price automatically
+
+      function calculateTotal() {
+        const selectedFeed = feed.value;
+        const selectedSize = size.value;
+        const bags = Number(quantity.value);
+
+        let price = 0;
+
+        if (selectedFeed && selectedSize) {
+          price = prices[selectedFeed][selectedSize];
+        }
+
+        const total = price * bags;
+
+        unitPrice.textContent = "KSh " + price.toLocaleString("en-KE");
+
+        totalPrice.textContent = "KSh " + total.toLocaleString("en-KE");
+      }
+
+      feed.addEventListener("change", calculateTotal);
+      size.addEventListener("change", calculateTotal);
+      quantity.addEventListener("input", calculateTotal);
+
+      // Show delivery location only when delivery is selected
+
+      delivery.addEventListener("change", function () {
+        deliveryDetails.style.display = "block";
+        location.required = true;
+      });
+
+      pickup.addEventListener("change", function () {
+        deliveryDetails.style.display = "none";
+        location.required = false;
+        location.value = "";
+      });
+
+      // Send order to WhatsApp
+
+      document
+        .getElementById("orderForm")
+        .addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          const name = document.getElementById("customerName").value.trim();
+          const phone = document.getElementById("phone").value.trim();
+          const selectedFeed = feed.value;
+          const selectedSize = size.value;
+          const bags = Number(quantity.value);
+          const method = document.querySelector('input[name="method"]:checked');
+
+          const deliveryLocation = location.value.trim();
+          const instructions = document
+            .getElementById("instructions")
+            .value.trim();
+
+          if (!Number.isInteger(bags) || bags < 1) {
+            alert("Please enter a valid number of bags.");
+            return;
+          }
+
+          if (!method) {
+            alert("Please select delivery or shop collection.");
+            return;
+          }
+
+          if (method.value === "Delivery" && !deliveryLocation) {
+            alert("Please enter your delivery location.");
+            return;
+          }
+
+          const price = prices[selectedFeed][selectedSize];
+          const total = price * bags;
+
+          const message =
+            "HELLO CCHEAL ANIMAL FEEDS!%0A%0A" +
+            "*NEW CUSTOMER ORDER*%0A%0A" +
+            "Customer Name: " +
+            encodeURIComponent(name) +
+            "%0A" +
+            "Customer Phone: " +
+            encodeURIComponent(phone) +
+            "%0A" +
+            "Feed Type: " +
+            encodeURIComponent(selectedFeed) +
+            "%0A" +
+            "Package Size: " +
+            selectedSize +
+            " kg%0A" +
+            "Number of Bags: " +
+            bags +
+            "%0A" +
+            "Price Per Bag: KSh " +
+            price +
+            "%0A" +
+            "TOTAL AMOUNT: KSh " +
+            total +
+            "%0A" +
+            "Collection Method: " +
+            encodeURIComponent(method.value) +
+            "%0A" +
+            (method.value === "Delivery"
+              ? "Delivery Location: " +
+                encodeURIComponent(deliveryLocation) +
+                "%0A"
+              : "") +
+            "Additional Instructions: " +
+            encodeURIComponent(instructions || "None");
+
+          const whatsappNumber = "254135146499";
+
+          const whatsappURL =
+            "https://wa.me/" + whatsappNumber + "?text=" + message;
+
+          window.open(whatsappURL, "_blank");
+        });
+    </script>
+  </body>
+</html>
